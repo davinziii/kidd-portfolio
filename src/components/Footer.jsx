@@ -1,5 +1,5 @@
 import './Footer.css'
-import { FaLinkedin, FaPhoneAlt} from "react-icons/fa";
+import { FaLinkedin, FaPhoneAltgit } from "react-icons/fa";
 import gmail from '../assets/gmail.png'
 import { FaXTwitter } from "react-icons/fa6";
 
